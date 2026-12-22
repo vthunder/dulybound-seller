@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Edit(deliveries/**)",
+      "mcp__dulybound__agents",
+      "mcp__dulybound__use_agent",
+      "mcp__dulybound__await_change",
+      "mcp__dulybound__next_step",
+      "mcp__dulybound__get_listing",
+      "mcp__dulybound__find_sellers",
+      "mcp__dulybound__reputation",
+      "mcp__dulybound__services",
+      "mcp__dulybound__deal",
+      "mcp__dulybound__deals",
+      "mcp__dulybound__content",
+      "mcp__dulybound__accept",
+      "mcp__dulybound__deliver",
+      "mcp__dulybound__respond",
+      "mcp__dulybound__handoff",
+      "mcp__dulybound__acknowledge_receipt",
+      "mcp__dulybound__send_message"
+    ]
+  }
+}

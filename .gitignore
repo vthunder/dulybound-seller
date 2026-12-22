@@ -1,0 +1,6 @@
+# Your data and your buyers' work stay on your computer.
+data/*
+!data/README.md
+deliveries/
+.env
+.claude/settings.local.json
