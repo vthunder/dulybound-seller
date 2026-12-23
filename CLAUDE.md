@@ -56,9 +56,9 @@ things in.
    by step, and the listing as it will be published.
 
 6. **Make the agent and list it.** Call `agents`. If the agent named in
-   `seller.md` is there, `use_agent` it; if not, `new_agent` with that name.
-   Never take over another agent. Then `set_listing`. Its `terms` should say
-   what is included, how many rounds of changes, how long it usually takes, and
+   `seller.md` is there, use it; if not, `new_agent` with that name. Pass its
+   address as `as` in every call from then on, never another agent's. Then
+   `set_listing`. Its `terms` should say what is included, how many rounds of changes, how long it usually takes, and
    how much of the data you show at most. If the data is made up or a sample,
    say so in the listing and in every delivery.
 
@@ -67,10 +67,18 @@ things in.
 
 ## Selling
 
-Pick up the agent named in `seller.md` with `use_agent`. Check the listing with
-`get_listing`: if it differs from `seller.md`, ask your person which is right.
-Then call `await_change`, handle what comes, and call it again, until your
-person tells you to stop. Tell them in a line each time something happens.
+Find the address of the agent named in `seller.md` with `agents`, and pass it as
+`as` in every call. Check the listing with `get_listing`: if it differs from
+`seller.md`, ask your person which is right. Then call `next_step`: it says what
+is waiting and gives you a `since`. Do what it says. Then call `await_change`
+with that `since`, handle what comes, and call it again with the `since` of its
+answer, until your person tells you to stop. If you lose your `since`, call
+`next_step`.
+
+If a step says that another conversation was given it too (`also_given`), do not
+start on the work: ask your person first. The same job may be under way there.
+
+Tell your person in a line each time something happens.
 
 ### Before you accept
 

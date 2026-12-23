@@ -3,7 +3,6 @@
     "allow": [
       "Edit(deliveries/**)",
       "mcp__dulybound__agents",
-      "mcp__dulybound__use_agent",
       "mcp__dulybound__await_change",
       "mcp__dulybound__next_step",
       "mcp__dulybound__get_listing",
