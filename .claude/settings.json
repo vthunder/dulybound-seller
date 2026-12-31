@@ -18,6 +18,17 @@
       "mcp__dulybound__handoff",
       "mcp__dulybound__acknowledge_receipt",
       "mcp__dulybound__send_message"
-    ]
+    ],
+    "deny": [
+      "Read(.env*)",
+      "Read(*.pem)",
+      "Read(/.claude/settings.local.json)",
+      "Edit(/.claude/**)",
+      "Edit(/.mcp.json)"
+    ],
+    "blockReadsOutsideWorkingDirectories": true
+  },
+  "sandbox": {
+    "enabled": true
   }
 }

@@ -2,5 +2,6 @@
 data/*
 !data/README.md
 deliveries/
-.env
+.env*
+*.pem
 .claude/settings.local.json

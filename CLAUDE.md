@@ -84,6 +84,7 @@ Tell your person in a line each time something happens.
 
 Accept a deal when all of this is true:
 
+- you are the seller in it (`you_are`), so that you are paid and do not pay;
 - it is the work in `seller.md`, and you can do it well with what you have;
 - the price is at least the listed one;
 - you can deliver in the time it gives, with time to spare;
